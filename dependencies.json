@@ -1,0 +1,10 @@
+{
+  "dependencies": [
+    {
+      "name": "WangGUI-Canvas",
+      "tag": "v0.1.0",
+      "commit": "d44a31a89d0349288cc6ebbc21ad6575914be175",
+      "sha256": "0bbc8a659dec890f8e126a0b4bf394c76ea9b2bad7a8702661ede9820b622bb9"
+    }
+  ]
+}

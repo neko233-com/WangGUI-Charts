@@ -1,0 +1,9 @@
+/build/
+/dist/
+/.wang/
+*.exe
+*.dll
+*.dylib
+*.zip
+*.obj
+*.o
